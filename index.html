@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Local Storage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Employee Local Storage Access</h1>
+
+    <div class="employee">
+        <input type="number" id="empId" placeholder="Enter Employee ID">
+        <input type="text" id="empName" placeholder="Enter Name">
+        <input type="text" id="empRole" placeholder="Enter Role">
+        <input type="number" id="empSalary" placeholder="Enter Salary">
+        <button id="addBtn">ADD EMPLOYEE</button>
+    </div>
+
+    <div class="search">
+        <input type="text" id="searchId" placeholder="Enter Employee ID">
+        <button id="searchBtn">Search</button>
+        <button id="deleteBtn">Delete</button>
+        <button id="updateBtn">Update</button>
+    </div>
+
+    <div class="result">
+        <h2>Result:</h2>
+        <span id="resultBox"></span>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
